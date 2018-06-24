@@ -9,10 +9,12 @@ _Please explain the business problem or opportunity in business terms without te
 **Current Solution**
 
 _If there are systems in place today which automate the above business problem/opportunity, please explain what exists._
-_Why Distributed Ledger Technology?_
+
+**Why Distributed Ledger Technology?**
 
 _Please explain how distributed ledger technology would improve the current solutions (if they exist) or enable new solutions which were previously unavailable. The goal here is to ensure we do not have a solution looking for problems, but problems where solutions would become possible or significantly improved by using distributed ledger technology._
-_Opportunity/Justification_
+
+**Opportunity/Justification**
 
 _Use this section to give details that support the value of pursuing these user stories using distributed ledger technology. Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data._
 
