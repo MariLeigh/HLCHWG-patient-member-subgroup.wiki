@@ -4,8 +4,9 @@ We aim to link longitudinal user data identified across silos to help inform dia
 
 While aggregated healthcare data can be a powerful tool for informing algorithms for patient diagnostics and treatment, Currently data are across various silos in Electronic Medical Records (EHR), laboratories, etc., residing with various stakeholders that form a center of trust around the individual. We need a way to connect these data across silos for a specific individual in a de-identified manner.
 
-Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a distributed ledger.
-Current Solution
+_Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a distributed ledger._
+
+**Current Solution**
 
 _If there are systems in place today which automate the above business problem/opportunity, please explain what exists._
 _Why Distributed Ledger Technology?_
