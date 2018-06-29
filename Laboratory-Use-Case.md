@@ -1,25 +1,25 @@
 **Section 1 - Problem Statement**
 
-We aim to link longitudinal user data identified across silos to help inform diagnostics and treatment. Giving the individual ownership of their electronic medical records and health data. 
+To link longitudinal user data identified across silos to help inform diagnostics and treatment - giving the individual ownership of their electronic medical records and health data. 
 
 While aggregated healthcare data can be a powerful tool for informing algorithms for patient diagnostics and treatment, Currently data are across various silos in Electronic Medical Records (EHR), laboratories, etc., residing with various stakeholders that form a center of trust around the individual. We need a way to connect these data across silos for a specific individual in a de-identified manner, while keeping the individual at the center of all data flow and access. 
 
-When thinking of this individual-owned health data record, we have identified 2 major use cases to explore (each of these with endless user journey and "sub use cases"
+When thinking of this individual-owned health data record, we have identified 2 major use cases to explore (each of these with endless user journey and "sub use cases":
 * Clinical trials
 * Sharing data across healthcare entities
-  * Emergency room visit - data with you 
-  * Acute incident that requires both in network and out network 
+  * Emergency room visit - how can an individual bring any relevant data with you to an emergency visit
+  * Acute incident that requires both in-network and out-network provider visits/interventions
 
-From here we need to narrow down this use cases to make the work more actionable - journey mapping seems like a logical next step - identifying the steps that a user would take engaging with our platform to get the expected results - then at each step of the way we can dig into the challenge areas below.
+From here we need to deconstruct these duse cases to make the work more actionable (we can't boil the ocean) - journey mapping seems like a logical next step - identifying the steps that a user would take along the way to get the expected results - then at each step of the way we can dig into the challenge areas below.
 
-Areas that we'll need to dig into for each "sub use case" include
+Areas that we'll need to dig into for each "sub use case" include:
 * Interoperability
 * Providence
 * Data standards
 * Data rights
 * Flow of consent and data
 
-Initial thoughts on journeys to map
+Initial thoughts on journeys to map:
 * someone signs up to engage in our platform in order to manage data from and engage in a clinical tral
 * someone is looking to manage data from a treatment protocol that requires visits/interventions with multiple physicians
 
