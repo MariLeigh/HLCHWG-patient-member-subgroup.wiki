@@ -26,6 +26,7 @@ Initial thoughts on journeys to map
 _Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a distributed ledger._
 
 **Current Solution**
+
 https://doc.ai/product - has been highlighted, but doesn't address data standardization and GitHub repo is here: https://github.com/HD2i/biomedical-blockchain#doc.ai
 
 We will also want to work with the Hyperledger ID team to understand better what they have thought of/built already. Once we have a journey map completed, we can loop them in and walk through it with them to gain insights. 
