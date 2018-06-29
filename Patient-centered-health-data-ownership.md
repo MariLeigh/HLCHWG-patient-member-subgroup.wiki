@@ -20,8 +20,9 @@ Areas that we'll need to dig into for each "sub use case" include:
 * Flow of consent and data
 
 Initial thoughts on journeys to map:
-* someone signs up to engage in our platform in order to manage data from and engage in a clinical tral
+* someone signs up to engage in our platform in order to manage data from and engage in a clinical trail
 * someone is looking to manage data from a treatment protocol that requires visits/interventions with multiple physicians
+* Opt-in for laboratory sample results to be leveraged to inform patient treatment protocols or diagnosis
 
 _Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a distributed ledger._
 
