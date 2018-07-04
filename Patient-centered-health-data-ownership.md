@@ -2,7 +2,7 @@
 
 To link longitudinal user data identified across silos to help inform diagnostics and treatment - giving the individual ownership of their electronic medical records and health data. 
 
-While aggregated healthcare data can be a powerful tool for informing algorithms for patient diagnostics and treatment, Currently data are across various silos in Electronic Medical Records (EHR), laboratories, etc., residing with various stakeholders that form a center of trust around the individual. We need a way to connect these data across silos for a specific individual in a de-identified manner, while keeping the individual at the center of all data flow and access. 
+While aggregated healthcare data can be a powerful tool for informing algorithms for patient diagnostics and treatment, Currently data are across various silos in Electronic Medical Records (EMR), laboratories, etc., residing with various stakeholders that form a center of trust around the individual. We need a way to connect these data across silos for a specific individual in a de-identified manner, while keeping the individual at the center of all data flow and access. 
 
 When thinking of this individual-owned health data record, we have identified 2 major use cases to explore (each of these with endless user journey and "sub use cases":
 * Clinical trials
