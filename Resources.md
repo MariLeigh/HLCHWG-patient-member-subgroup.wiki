@@ -1,0 +1,3 @@
+Take a look at how UK NHS is solving this same problem: https://www.engadget.com/2018/06/29/britain-nhs-anonymous-health-data-privitar/
+
+If they(UK NHS) choose pay to access, which they seem to be leaning towards- we could build the system that holds the pointers to the data or we can look to their solution as an example and create the platform that de-identifies the data and then houses the hash pointers so hospitals can monetize or share their data. 
