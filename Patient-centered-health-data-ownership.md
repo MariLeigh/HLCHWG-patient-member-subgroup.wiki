@@ -14,7 +14,7 @@ From here we need to deconstruct these duse cases to make the work more actionab
 
 Areas that we'll need to dig into for each "sub use case" include:
 * Interoperability
-* Providence
+* Provenance
 * Data standards
 * Data rights
 * Flow of consent and data
