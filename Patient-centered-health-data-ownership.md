@@ -10,7 +10,7 @@ When thinking of this individual-owned health data record, we have identified 2 
   * Emergency room visit - how can an individual bring any relevant data with you to an emergency visit
   * Acute incident that requires both in-network and out-network provider visits/interventions
 
-From here we need to deconstruct these duse cases to make the work more actionable (we can't boil the ocean) - journey mapping seems like a logical next step - identifying the steps that a user would take along the way to get the expected results - then at each step of the way we can dig into the challenge areas below.
+From here we need to deconstruct these use cases to make the work more actionable (we can't boil the ocean) - journey mapping seems like a logical next step - identifying the steps that a user would take along the way to get the expected results - then at each step of the way we can dig into the challenge areas below.
 
 Areas that we'll need to dig into for each "sub use case" include:
 * Interoperability
