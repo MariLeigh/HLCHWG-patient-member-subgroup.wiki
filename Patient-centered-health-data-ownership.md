@@ -1,3 +1,5 @@
+**All of this content has been moved to they Hyperleder HCWG Wiki - This information is no longer being maintained**
+
 **Section 1 - Problem Statement**
 
 To link longitudinal user data identified across silos to help inform diagnostics and treatment - giving the individual ownership of their electronic medical records and health data. 
